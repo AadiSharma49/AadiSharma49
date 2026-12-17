@@ -1,11 +1,6 @@
-<!-- ═══════════════ HERO BANNER ═══════════════ -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f6feb&height=200&section=header&text=Aaditya%20Sharma&fontSize=52&fontColor=e6edf3&animation=fadeIn&fontAlignY=35&desc=Software%20Engineer%20%C2%B7%20Full-Stack%20%2B%20AI%20Systems&descSize=18&descAlignY=55&descColor=8b949e" width="100%" alt="banner"/>
+  <img src="./assets/banner.svg" width="100%" alt="Aaditya Sharma, Software Engineer, Full-Stack + AI Systems"/>
 </div>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2500&pause=800&color=58A6FF&center=true&vCenter=true&width=600&lines=I+build+AI-powered+products+end+to+end;LLM+pipelines+%C2%B7+RAG+%C2%B7+Chrome+extensions+%C2%B7+APIs;Currently+shipping+RelayOS+%E2%80%94+decision+memory+for+engineers" alt="Typing SVG" />
-</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/aaditya-sharma-978163250/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
@@ -14,19 +9,23 @@
   <img src="https://komarev.com/ghpvc/?username=AadiSharma49&style=for-the-badge&color=1f6feb" alt="Profile views"/>
 </p>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider">
+<img src="./assets/divider.svg" width="100%" alt="">
 
 ## About Me
 
 **Software engineer building AI-native products** — from browser extensions that capture LLM conversations, to RAG pipelines that make them searchable forever.
 
--  **Building:** [Mnemo](https://github.com/AadiSharma49/Mnemo) — decision memory SaaS for engineers. Captures conversations from Claude, ChatGPT & Cursor, extracts structured decisions with Gemini, makes them permanently searchable.
+-  **Building:** [Mnemo](https://github.com/AadiSharma49/Mnemo) — decision memory SaaS for engineers. Captures conversations from ChatGPT, Claude & Gemini, extracts structured decisions with Gemini, makes them permanently searchable.
 -  **Also shipping:** [preflight](https://github.com/AadiSharma49/preflight) — CLI + GitHub Action that scans your codebase and tells you what actually breaks before you upgrade an npm dependency. Published on npm.
 -  **Background:** BCA (University of Rajasthan) · Software Engineering certification, IIT Mandi · AWS Certified
 -  **Experience:** SWE Intern @ Nandigo Technologies Pvt. Ltd (Remote) :: SWE Intern @ Axonari (Remote) :: Open source @ Aden Hive (Remote)
 -  **Reach me:** [aadi198555@gmail.com](mailto:aadi198555@gmail.com)
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider">
+<img src="./assets/divider.svg" width="100%" alt="">
+
+<p align="center">
+  <img src="./assets/terminal.svg" width="80%" alt="Terminal: Aaditya builds Mnemo and preflight"/>
+</p>
 
 ## Flagship Projects
 
@@ -34,25 +33,26 @@
 <tr>
 <td width="50%" valign="top">
 
-### RelayOS
+### [Mnemo](https://github.com/AadiSharma49/Mnemo) · [Live](https://relay-os-three.vercel.app)
 **Decision memory for engineers**
 
 Every architectural decision you make inside AI tools — captured, structured, and searchable forever.
 
-- Chrome extension that scrapes conversations from **Claude, ChatGPT & Cursor**
+- Chrome extension that captures conversations from **ChatGPT, Claude & Gemini**
 - **Gemini-powered extraction** of structured decisions from raw chat
 - **RAG-based Memory Chat** — ask questions against your entire decision history
 - Conflict detection that flags when a new decision contradicts an old one
+- **MCP server** that brings your decisions into Claude Code, Cursor & VS Code
 
-`Next.js` `TypeScript` `FastAPI` `PostgreSQL` `Gemini API` `RAG` `Chrome Extension APIs`
+`Next.js` `TypeScript` `PostgreSQL` `pgvector` `Prisma` `Gemini API` `MCP` `Chrome Extension APIs`
 
 </td>
 <td width="50%" valign="top">
 
-### preflight
+### [preflight](https://github.com/AadiSharma49/preflight)
 **See what breaks before you upgrade**
 
-Reads a changelog and guesses which files are affected? No — scans your actual code with AST parsing, matches real usage against real changelog text, and tells you exactly what's a certain break vs a maybe.
+No guessing from a changelog alone. It scans your actual code with AST parsing, matches real usage against real changelog text, and tells you exactly what's a certain break vs a maybe.
 
 - **AST usage scanner** — finds every real usage of a package, including TypeScript type-only imports most tools miss
 - **Real changelog matching** — GitHub Releases + CHANGELOG.md fallback, cross-referenced against your actual code
@@ -65,7 +65,7 @@ Reads a changelog and guesses which files are affected? No — scans your actual
 </tr>
 </table>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider">
+<img src="./assets/divider.svg" width="100%" alt="">
 
 ##  Tech Stack
 
@@ -109,30 +109,27 @@ Reads a changelog and guesses which files are affected? No — scans your actual
   <img src="https://img.shields.io/badge/Firebase-DD2C00?style=for-the-badge&logo=firebase&logoColor=white">
 </p>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider">
+<img src="./assets/divider.svg" width="100%" alt="">
 
 ## GitHub Stats
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=AadiSharma49&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=1f6feb&text_color=8b949e" height="165" alt="GitHub stats"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AadiSharma49&theme=github-dark-blue&hide_border=true&background=0d1117&ring=1f6feb&fire=58a6ff&currStreakLabel=58a6ff" height="165" alt="GitHub streak"/>
+  <img src="https://streak-stats.demolab.com/?user=AadiSharma49&theme=github-dark-blue&hide_border=true&background=0d1117&ring=1f6feb&fire=58a6ff&currStreakLabel=58a6ff" height="165" alt="GitHub streak"/>
 </p>
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AadiSharma49&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=8b949e&langs_count=8" height="165" alt="Top languages"/>
 </p>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider">
+<img src="./assets/divider.svg" width="100%" alt="">
 
 
-<div align="center">
-  <img src="https://media.giphy.com/media/xUPGcC8zFs7jm9Djoc/giphy.gif" width="380" alt="Mark Zuckerberg on stage"/>
-  <br/><br/>
-  <br/>
-  <strong>— Mark Zuckerberg</strong>
-</div>
+## Contribution Snake
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider">
+<p align="center">
+  <img src="https://raw.githubusercontent.com/AadiSharma49/AadiSharma49/output/snake.svg" width="100%" alt="Snake eating my contribution graph"/>
+</p>
 
 <div align="center">
 
