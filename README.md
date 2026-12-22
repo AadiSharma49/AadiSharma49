@@ -34,7 +34,7 @@
 <tr>
 <td width="50%" valign="top">
 
-### RelayOS
+### Mnemo
 **Decision memory for engineers**
 
 Every architectural decision you make inside AI tools — captured, structured, and searchable forever.
